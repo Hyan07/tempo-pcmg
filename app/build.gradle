@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'br.com.operacaoaprovacao'
+ compileSdk 35
+ defaultConfig { applicationId 'br.com.operacaoaprovacao'; minSdk 23; targetSdk 35; versionCode 1; versionName '1.0' }
+}
